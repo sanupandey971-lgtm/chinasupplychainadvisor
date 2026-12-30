@@ -1,0 +1,41 @@
+# China Supply Chain Advisor
+
+> Independent on-the-ground supplier verification, factory due diligence, supply chain risk analysis, and project feasibility advisory for international buyers sourcing from China. We strictly represent buyer interests to uncover fake factories, trading intermediaries, unauthorized subcontracting, and quality fade before capital transfers.
+
+- Website: https://chinasupplychainadvisor.com/
+- Contact: hong@chinasupplychainadvisor.com
+- Response Time: Preliminary supplier risk review within 24 hours (confidential)
+
+## Core Services
+
+- [China Supplier Due Diligence Services](https://chinasupplychainadvisor.com/services/): Overview of our 5-step investigation workflow and 25-point due diligence framework covering legal/financial verification, production authenticity, quality governance, ISO/BSCI/SEDEX compliance, and logistics reliability.
+- [Supplier Investigation](https://chinasupplychainadvisor.com/services/Supplier-Investigation.html): Background checks on Chinese suppliers, business registration, ownership, litigation history, and trading company vs. factory verification.
+- [Factory Investigation](https://chinasupplychainadvisor.com/services/Factory-Investigation.html): On-site verification of floor activity, workforce consistency, equipment assets, real production capacity, and unauthorized subcontracting detection.
+- [Supply Chain Risk Analysis](https://chinasupplychainadvisor.com/services/Supply-Chain-Risk-Analysis.html): End-to-end risk assessment across quality, compliance, single-supplier dependency, logistics, and contractual exposure.
+- [Project Feasibility Analysis](https://chinasupplychainadvisor.com/services/Project-Feasibility-Analysis.html): Feasibility evaluation for manufacturing and sourcing investments in China.
+
+## Free Assessment & Company Info
+
+- [Free Chinese Supplier Risk Check](https://chinasupplychainadvisor.com/risk-check.html): Submit supplier details for a confidential preliminary risk review based on public records, company structure, and export history.
+- [Supplier Investigation Report Sample](https://chinasupplychainadvisor.com/report-sample.html): Example structure of the due diligence reports delivered to international buyers.
+- [How We Work](https://chinasupplychainadvisor.com/how-we-work.html): Step-by-step overview of our investigation process.
+- [About China Supply Chain Advisor](https://chinasupplychainadvisor.com/about.html): Mission and independent buyer-side advisory approach.
+- [Contact / Request Supplier Verification](https://chinasupplychainadvisor.com/contact.html): Confidential inquiry page for international procurement teams.
+
+## Featured Investigation Case Studies
+
+- [Real Case Studies Overview](https://chinasupplychainadvisor.com/case-studies.html): Summary of real-world supplier fraud interceptions and risk audits.
+- [Unmasking a Trading Intermediary in Zhejiang ($200K Risk Prevented)](https://chinasupplychainadvisor.com/insights/How%20to%20Avoid%20Fake%20Factory%20China.html): Zero-trust verification exposing a phantom manufacturer in Zhejiang before a $200,000 procurement payment.
+- [The Capacity Trap & Unauthorized Subcontracting in Dongguan](https://chinasupplychainadvisor.com/insights/How%20to%20Identify%20a%20Trading%20Company%20in%20China.html): Unannounced audit in Dongguan exposing capacity fraud and intercepted unauthorized subcontracting.
+- [The "Golden Sample" Trap & Quality Fade (Ningbo XRF Verification)](https://chinasupplychainadvisor.com/insights/Golden%20Sample%20Quality%20Failure%20China.html): Forensic XRF spectrometer test catching 304 vs. 316L stainless steel material substitution before shipment.
+- [The Tooling Hostage Crisis & Parallel Manufacturing Expose (Shenzhen)](https://chinasupplychainadvisor.com/insights/The%20Tooling%20Hostage%20Crisis%20%26%20Parallel%20Manufacturing%20Expose.html): 25-point forensic audit using mold shot counters to expose 68,000+ unauthorized units produced from a client's $65k injection mold during ghost shifts.
+
+## Insights & Guides
+
+- [Supply Chain Risk Insights Hub](https://chinasupplychainadvisor.com/insights/): Research and articles on China manufacturing risk, factory audits, supplier verification, and procurement strategy.
+- [How to Detect Fake Chinese Manufacturers](https://chinasupplychainadvisor.com/insights/how-to-detect-fake-chinese-manufacturers.html): Practical guide to spotting trading fronts posing as real factories.
+- [How European Buyers Lose Money When Sourcing From China](https://chinasupplychainadvisor.com/insights/how-european-buyers-lose-money-when-sourcing-from-china.html): Common failure modes including fake capacity, trading intermediaries, quality fade, and hidden subcontracting.
+
+## Optional
+
+- [Sitemap](https://chinasupplychainadvisor.com/sitemap.xml): Canonical list of indexable pages on chinasupplychainadvisor.com.
