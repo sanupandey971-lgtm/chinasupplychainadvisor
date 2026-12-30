@@ -1,33 +1,188 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-<url>
-<loc>https://www.chinasupplychainadvisor.com/</loc>
-</url>
-
-<url>
-<loc>https://www.chinasupplychainadvisor.com/insights/</loc>
-</url>
-
-<url>
-<loc>https://www.chinasupplychainadvisor.com/insights/how-to-detect-fake-chinese-manufacturers.html</loc>
-</url>
-
-<url>
-<loc>https://www.chinasupplychainadvisor.com/insights/how-to-verify-chinese-factory-profiles-capacity.html</loc>
-</url>
-
-<url>
-<loc>https://www.chinasupplychainadvisor.com/insights/common-quality-control-failures.html</loc>
-</url>
-
-<url>
-<loc>https://www.chinasupplychainadvisor.com/insights/hidden-risks-in-chinese-manufacturing.html</loc>
-</url>
-
-<url>
-<loc>https://www.chinasupplychainadvisor.com/insights/before-placing-large-orders-in-china.html</loc>
-</url>
-
+  <url>
+    <loc>https://chinasupplychainadvisor.com/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/case-studies.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/contact.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/risk-check.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/services/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/about.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/how-we-work.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/Golden%20Sample%20Quality%20Failure%20China.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/How%20to%20Avoid%20Fake%20Factory%20China.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/How%20to%20Identify%20a%20Trading%20Company%20in%20China.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/The%20Tooling%20Hostage%20Crisis%20%26%20Parallel%20Manufacturing%20Expose.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/report-sample.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/services/Factory-Investigation.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/services/Project-Feasibility-Analysis.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/services/Supplier-Investigation.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/services/Supply-Chain-Risk-Analysis.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/how-european-buyers-lose-money-when-sourcing-from-china.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/how-to-detect-fake-chinese-manufacturers.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/before-placing-large-orders-in-china.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/china-project-investment-feasibility.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/common-quality-control-failures.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/financial-risk-signals-in-chinese-suppliers.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/hidden-risks-in-chinese-manufacturing.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/how-procurement-teams-reduce-supplier-risk.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/how-subcontracting-damages-product-quality.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/how-to-verify-chinese-factory-profiles-capacity.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/legal-risk-in-china-manufacturing-contracts.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/logistics-risk-in-cross-border-supply-chains.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/long-term-supplier-dependency-risk.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/political-and-regulatory-risk-in-china-sourcing.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/regional-manufacturing-cluster-advantages-in-china.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/signs-a-chinese-factory-is-not-real.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/trading-company-vs-real-factory-in-china.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/why-moq-requirements-hide-supplier-chain-risk.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/why-supplier-background-checks-are-necessary.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://chinasupplychainadvisor.com/insights/why-visiting-factories-is-not-enough.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>

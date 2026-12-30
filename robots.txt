@@ -1,0 +1,31 @@
+User-agent: *
+Allow: /
+Disallow: /tests/
+Disallow: /add_back_parent.py
+
+# Explicitly welcome AI search and retrieval crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://chinasupplychainadvisor.com/sitemap.xml
